@@ -1,2 +1,2 @@
-# cyclistic-membership-growth-analytics
-End-to-end data analysis of 12-month Cyclistic bike-share trip data (Oct 2025 - Oct 2026) to uncover rider behavior differences and convert casual riders into annual members.
+# Cyclistic Rider Behavior Analysis (2025–2026)
+This project analyzes 12 months of historical Cyclistic bike-share trip data (October 2025 - October 2026) to identify key behavioral differences between casual riders and annual members. Following the six phases of the data analysis process (Ask, Prepare, Process, Analyze, Share, and Act), the study uncovers usage patterns across ride duration, trip frequency, and peak riding days to deliver three data-driven marketing recommendations aimed at converting casual riders into profitable annual members.
